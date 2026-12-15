@@ -40,7 +40,7 @@ export const gapPoints = [
   },
   {
     kicker: "The industry fact",
-    title: "Hospitality is a recognition profession.",
+    title: "Hospitality is a profession built on recognition.",
     text: "CHTM prepares graduates for tourism and hospitality, including the Department of Tourism’s Filipino Brand of Service Excellence: warmth, courtesy, and the sense of being attended to. The same college had no standing way to attend to its own faculty, staff, and utility personnel.",
   },
 ]
@@ -54,7 +54,7 @@ export const moves = [
   {
     n: "02",
     title: "Write the weights",
-    text: "Each regular award has qualifications, a point system, a selection sequence, and a named committee. Where students, peers, or clients hold part of the score, the policy states how many of them are asked. Ties are allowed, and research and extension use plus factors only to separate equals, so junior faculty ranks are not locked out.",
+    text: "Each regular award has qualifications, a point system, a selection sequence, and a named committee. Where students, peers, or clients hold part of the score, the policy states how many of them are asked. Ties are allowed, and research and extension use plus factors only to separate equals, so junior faculty are not locked out.",
   },
   {
     n: "03",
@@ -100,7 +100,7 @@ export const awards = [
     ],
     judges:
       "Administrative Officer V, Human Resource Management Officer, and one senior non-teaching representative.",
-    why: "The same leadership standard applied to the offices that keep the college running.",
+    why: "The same leadership standard applies to the offices that keep the college running.",
   },
   {
     id: "faculty",
@@ -362,7 +362,7 @@ export const sources = [
   {
     title: "Pag-Omaw 2026",
     detail:
-      "A separate college rite, 5 May 2026, appreciating host training establishments. It is not a CARES award. It is cited here as evidence that the college’s culture of thanks also faces industry partners.",
+      "A separate college rite, held on 5 May 2026, to appreciate host training establishments. It is not a CARES award. It is cited here as evidence that the college’s culture of thanks also extends to industry partners.",
     href: "https://parsu.edu.ph/component/content/article/parsu-chtm-holds-pag-omaw-2026-strengthens-industry-linkages-with-htes?Itemid=449&catid=11",
     kind: "ParSU news, 6 May 2026",
   },

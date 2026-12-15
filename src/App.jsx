@@ -70,13 +70,13 @@ export default function App() {
                 <span className="block">a system.</span>
               </h1>
               <p className="mt-5 font-serif text-2xl italic leading-snug text-gold sm:text-3xl">
-                And excellence a culture.
+                And making excellence a culture.
               </p>
               <p className="mt-6 max-w-md text-lg leading-relaxed text-ink">
                 CARES is how the college honors its own people.{" "}
                 <span className="font-serif italic">Gawad Marhayon</span> — from the Bikol word{" "}
-                <em>marhay</em>, good, excellent — is the rite. The policy is what lets the morning
-                happen again.
+                <em>marhay</em>, meaning good or excellent — is the rite. The policy is what lets
+                the morning happen again.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
@@ -125,8 +125,8 @@ export default function App() {
               <SectionHeading
                 index="01"
                 kicker="The practice"
-                title="Thanks, with a date, a weight, and a name."
-                lede="CARES is the College Awards and Recognition for Excellence in Service. It gives the San Jose campus a way to see faculty, staff, utility personnel, and student organizations while the work is still fresh."
+                title="Appreciation now has a date, a weight, and a name."
+                lede="CARES is the College Awards and Recognition for Excellence in Service. It gives the San Jose campus a way to recognize faculty, staff, utility personnel, and student organizations while the work is still fresh."
               />
             </Reveal>
             <div className="mt-10 grid gap-4 lg:grid-cols-3">
@@ -153,8 +153,8 @@ export default function App() {
               <SectionHeading
                 index="02"
                 kicker="The gap"
-                title="Thanks, kept close to the people who earn it."
-                lede="Partido State University, created under Republic Act 9029, already had a university awards night. San Jose Campus — the former San Jose Polytechnic Institute, now the College of Hospitality and Tourism Management — did not have a system of its own."
+                title="The college had no recognition system of its own."
+                lede="Partido State University, created under Republic Act 9029, already held Parangal, the awards night of the Charter Anniversary. San Jose Campus — the former San Jose Polytechnic Institute, now the College of Hospitality and Tourism Management — depended on that university rite alone."
               />
             </Reveal>
             <div className="mt-10 grid gap-8 md:grid-cols-3">
@@ -187,7 +187,7 @@ export default function App() {
               <SectionHeading
                 index="03"
                 kicker="The system"
-                title="Five moves, from a missing policy to a rite with rules."
+                title="Five moves carry the college from a missing policy to a rite with rules."
                 lede="The college’s own phrase is the design: appreciation becomes a system, and excellence becomes a culture. The sequence is short enough for another college to copy."
               />
             </Reveal>
@@ -244,7 +244,7 @@ export default function App() {
               <SectionHeading
                 index="05"
                 kicker="A day in the record"
-                title="6 April 2026, then the order that locked it in."
+                title="The 6 April rite was followed by the order that locked it in."
                 lede="The college held its On-the-Spot Recognition and Quarterly Excellence Awards on 6 April. Fifteen days later the Dean issued the policy that makes the practice survive a change of officers."
               />
               <ul className="mt-8 grid gap-4">
@@ -287,8 +287,8 @@ export default function App() {
               <SectionHeading
                 index="06"
                 kicker="Evidence"
-                title="Conferment, as the college practices it."
-                lede="Photographs from San Jose Campus. Select any frame to read it larger. Previous and Next move through the set."
+                title="How the college practices conferment."
+                lede="Photographs from San Jose Campus. Select any frame to view it at a larger size. Previous and Next move through the set."
               />
             </Reveal>
             <div className="mt-10">
@@ -302,18 +302,18 @@ export default function App() {
             <SectionHeading
               index="07"
               kicker="What changed"
-              title="A college rite, with a path into the university night."
+              title="A college rite with a path into the university awards night."
               lede="The first year is on the record: a written policy, an office order, a morning of conferment, and more than fifty recognitions. The reading below stays inside those documents."
             />
 
             <div className="mt-10 grid gap-4 lg:grid-cols-3">
               <article className="rounded-2xl bg-navy p-6 text-white">
-                <h3 className="font-serif text-2xl">Nearer than charter night</h3>
+                <h3 className="font-serif text-2xl">Nearer than the charter night</h3>
                 <p className="mt-3 text-white/85">
                   The university already holds Parangal. CARES places a full recognition code inside
                   one college, times it to the week and the semester, and ties every regular award
-                  to an instrument CHED, the Civil Service Commission, or the university already
-                  requires. The Bikol name keeps the rite particular to Partido. Student
+                  to an instrument that CHED, the Civil Service Commission, or the university
+                  already requires. The Bikol name keeps the rite particular to Partido. Student
                   organizations, coaches, utility personnel, and job-order staff stand in the same
                   line as the outstanding faculty member.
                 </p>
@@ -329,13 +329,13 @@ export default function App() {
                 </p>
               </article>
               <article className="rounded-2xl border border-line bg-paper p-6">
-                <h3 className="font-serif text-2xl text-navy">One college, fully</h3>
+                <h3 className="font-serif text-2xl text-navy">One college, covered in full</h3>
                 <p className="mt-3 text-muted">
                   The practice covers the College of Hospitality and Tourism Management at San Jose
                   Campus: Bachelor of Science in Tourism Management and Bachelor of Science in
                   Hospitality Management, both AACCUP Level III and covered by CHED certificates of
-                  program compliance. Twelve doors, and the college’s report of more than 50
-                  recognitions in 2026, with a designed path into university Parangal.
+                  program compliance. It has twelve awards, the college’s report of more than 50
+                  recognitions in 2026, and a designed path into university Parangal.
                 </p>
               </article>
             </div>
@@ -400,13 +400,13 @@ export default function App() {
                 </ul>
               </article>
               <article className="rounded-2xl border border-line bg-cream p-6">
-                <h3 className="font-serif text-2xl text-navy">Fairness written in</h3>
+                <h3 className="font-serif text-2xl text-navy">Fairness written into the rules</h3>
                 <ul className="mt-3 grid gap-2 text-muted">
-                  <li>Appeal within five working days of the release of results. Decision within ten working days. The decision is final.</li>
+                  <li>An appeal must be filed within five working days of the release of results. The panel decides within ten working days, and the decision is final.</li>
                   <li>Grounds include miscalculation, a broken procedure, eligibility, and any other defect that touches the integrity of the evaluation.</li>
                   <li>Members disclose conflicts and inhibit. If the secretariat is nominated, an alternate is designated.</li>
                   <li>Personal data and ratings are limited to authorized personnel and handled under National Privacy Commission rules.</li>
-                  <li>Pending administrative cases can disqualify, subject to existing rules and due process.</li>
+                  <li>A pending administrative case can disqualify a nominee, subject to existing rules and due process.</li>
                 </ul>
               </article>
             </div>
@@ -435,7 +435,7 @@ export default function App() {
             <SectionHeading
               index="09"
               kicker="Sources"
-              title="What this page is built from."
+              title="The sources this page is built from."
               lede="College documents in the working file, the public profile of the campus, and the Civil Service PRAISE circular. Claims stay inside those sources."
             />
             <ul className="mt-10 divide-y divide-line border-y border-line">
