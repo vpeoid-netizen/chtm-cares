@@ -153,7 +153,7 @@ export default function App() {
               <SectionHeading
                 index="02"
                 kicker="The gap"
-                title="A hospitality college had no college way to say thank you."
+                title="Thanks, kept close to the people who earn it."
                 lede="Partido State University, created under Republic Act 9029, already had a university awards night. San Jose Campus — the former San Jose Polytechnic Institute, now the College of Hospitality and Tourism Management — did not have a system of its own."
               />
             </Reveal>
